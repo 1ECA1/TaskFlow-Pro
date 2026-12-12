@@ -200,6 +200,7 @@ MEDIA_ROOT = BASE_DIR / "media"
 CORS_ALLOWED_ORIGINS = [
     # Local React development
     "http://localhost:5173",
+    "http://localhost:5174",
 
     # Netlify production frontend
     "https://taskora-one.netlify.app",
@@ -213,6 +214,7 @@ CORS_ALLOWED_ORIGINS = [
 CSRF_TRUSTED_ORIGINS = [
     # Local development
     "http://localhost:5173",
+    "http://localhost:5174",
 
     # Netlify frontend
     "https://taskora-one.netlify.app",
